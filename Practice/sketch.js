@@ -1,3 +1,31 @@
+
+
+asunc 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
 async function setup() {
   createCanvas(windowWidth, windowHeight);
   
@@ -34,7 +62,7 @@ function drawFootprint(size) {
 
   endShape(CLOSE);
 }
-
+/*
 
 
 
