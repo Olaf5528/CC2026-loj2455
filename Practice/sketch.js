@@ -1,9 +1,72 @@
+// Global variables
+let spiritX = 200;
+let spiritY = 200;
+let trail = [];
 
+function setup() {
+  createCanvas(600, 600);
+}
 
-asunc 
+function draw() {
+  background(20, 24, 35);
 
+  // Smooth movement toward the mouse
+  spiritX = lerp(spiritX, mouseX, 0.08);
+  spiritY = lerp(spiritY, mouseY, 0.08);
 
+  // Generate glowing particles
+  trail.push({
+    x: spiritX + random(-4, 4),
+    y: spiritY + random(-4, 4),
+    size: random(12, 20),
+    alpha: 200
+  });
 
+  // Display and update the trail
+  noStroke();
+
+  for (let i = trail.length - 1; i >= 0; i--) {
+    let p = trail[i];
+
+    fill(100, 220, 255, p.alpha);
+    circle(p.x, p.y, p.size);
+
+    p.alpha -= 5;
+    p.size *= 0.96;
+
+    if (p.alpha <= 0) {
+      trail.splice(i, 1);
+    }
+  }
+
+  drawSpirit(spiritX, spiritY);
+}
+
+// Draw the glowing circle
+function drawSpirit(x, y) {
+  push();
+  translate(x, y);
+
+  noStroke();
+
+  // Outer glow
+  fill(100, 220, 255, 20);
+  circle(0, 0, 100);
+
+  // Middle glow
+  fill(100, 220, 255, 50);
+  circle(0, 0, 80);
+
+  // Inner glow
+  fill(150, 230, 255, 100);
+  circle(0, 0, 60);
+
+  // Main circular body
+  fill(220, 250, 255);
+  circle(0, 0, 40);
+
+  pop();
+}
 
 
 
