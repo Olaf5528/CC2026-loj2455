@@ -17,8 +17,6 @@ Using projection mapping, I wanted to bring this little universe outside the com
 
 #### Me showing with hand model
 
-[Watch the video](https://youtu.be/UJ-bWM1_5jo)
+[Watch the video](Final_Code.mp4)
 
-#### Only Projection 
 
-[Watch the video](https://youtu.be/89ydNRrmvWE)
